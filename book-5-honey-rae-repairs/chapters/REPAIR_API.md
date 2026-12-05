@@ -8,7 +8,7 @@ This chapter provides information, and the data needed, for the API that will be
 
 ### Explanation of Data and Relationships
 
-Watch the [Honey Rae Client Side ERD](https://watch.screencastify.com/v/kZGoJhLMtuVFRjkrVm47) video for an explanation about the structure and relationships defined in the ERD.
+Watch the [Honey Rae Client Side ERD](https://drive.google.com/file/d/1sexArmj8Ws9B9loGtSvHQejW_6v5zv9A/view?usp=drive_link) video for an explanation about the structure and relationships defined in the ERD.
 
 
 ### Copy of the ERD
